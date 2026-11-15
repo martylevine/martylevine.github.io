@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="index, follow" />
+  <meta name="description" content="Brewd. — NYC's café social network. Legal documents." />
+  <title>Brewd.</title>
+  <style>
+    :root {
+      --bg-top: #2C1A0E;
+      --bg-bottom: #1E1209;
+      --card: #2A1810;
+      --border: #6F4E37;
+      --text: #EDE0C8;
+      --text-strong: #F5EFE6;
+      --muted: #C4A882;
+      --muted-2: #A0876A;
+      --accent: #FBB040;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 16px 64px;
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+      background-attachment: fixed;
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+    }
+    .wrap { max-width: 520px; width: 100%; text-align: center; }
+    .wordmark {
+      font-size: 56px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-strong);
+      margin: 0;
+    }
+    .wordmark .dot { color: var(--accent); }
+    .tagline {
+      color: var(--muted);
+      font-size: 15px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin: 10px 0 36px;
+    }
+    .links { display: flex; flex-direction: column; gap: 14px; }
+    a.btn {
+      display: block;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 22px;
+      color: var(--text-strong);
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+      transition: border-color 0.15s ease;
+    }
+    a.btn:hover { border-color: var(--accent); }
+    a.btn .arrow { color: var(--accent); float: right; }
+    footer {
+      color: var(--muted-2);
+      font-size: 13px;
+      margin: 36px 0 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="wordmark">Brewd<span class="dot">.</span></p>
+    <p class="tagline">NYC's café social network</p>
+    <div class="links">
+      <a class="btn" href="privacy-policy.html">Privacy Policy <span class="arrow">&rarr;</span></a>
+      <a class="btn" href="terms-of-service.html">Terms of Service <span class="arrow">&rarr;</span></a>
+    </div>
+    <footer>&copy; 2026 Brewd. · Made in New York</footer>
+  </div>
+</body>
+</html>
